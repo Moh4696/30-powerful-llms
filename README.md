@@ -7,7 +7,7 @@ For every model you get:
 - **PC / RAM recommendations** — a table of variants with the hardware each needs.
 - **How to install** — copy-paste commands (Ollama, LM Studio, Hugging Face) or API setup.
 
-> ⚠️ **This space moves fast.** Model names, sizes, licenses, and free-tier limits change constantly. Always confirm the current model card and rate limits before building anything serious. For live free-tier quotas, the canonical living list is [`cheahjs/free-llm-api-resources`](https://github.com/cheahjs/free-llm-api-resources).
+> ⚠️ **This space moves fast.** Model names, sizes, licenses, and free-tier limits change constantly. Always confirm the current model card and rate limits before building anything serious. For live free-tier quotas, the canonical living list is [`mnfst/awesome-free-llm-apis`](https://github.com/mnfst/awesome-free-llm-apis).
 
 ---
 
